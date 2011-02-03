@@ -36,13 +36,13 @@ This task doesn't have a creation date:
 
 <code>(A) Call Mom 2011-03-02</code>
  
-### Rule 3: Contexts and Projects can appear ANYWHERE in the string after priority/prepended date.
+### Rule 3: Contexts and Projects may appear anywhere in the line _after_ priority/prepended date.
 
-There may be more than one context or project. 
+There may be more than one context or project. A context or a project can contain any alphanumeric character, as well as special characters like dashes, but it cannot contain a space. A context is preceded by an @ sign. A project is preceded by an plus + sign.
 
-For example, this task is part of the +Family and +Peace projects as well as the @iphone and @phone contexts:
+For example, this task is part of the +Family and +PeaceLoveAndHappiness projects as well as the @iphone and @phone contexts:
 
-<code>(A) Call Mom +Family +Peace @iphone @phone</code>
+<code>(A) Call Mom +Family +PeaceLoveAndHappiness @iphone @phone</code>
 
 ## Complete Tasks: 2 Format Rules
 
