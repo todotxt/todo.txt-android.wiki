@@ -18,6 +18,7 @@ For example, this is a task with an A priority:
 These tasks have no priority:
 
 <code>Really gotta call Mom (A) @phone @someday
+
 (b)->get back to the boss</code>
 
 ### Rule 2: The date you created the task may optionally appear directly after priority and a space.
