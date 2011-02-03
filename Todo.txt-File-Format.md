@@ -1,6 +1,6 @@
-Todo.txt is a plain text file, but to parse task metadata like priority, projects, context, creation and completion date, there are a few very simple but flexible file format rules.
+Todo.txt is a plain text file, but to take advantage of structured task metadata like priority, projects, context, creation and completion date, there are a few very simple but flexible file format rules.
 
-These rules make the todo.txt file both readable by humans, and easily parsed by tools like the Todo.txt Touch mobile app and Todo.txt Command Line interface. This format has been developed and refined over the course of 5 years by the (Todo.txt community)[[http://groups.yahoo.com/group/todotxt/]] of users and developers.
+These rules make the todo.txt file both readable by humans, and easily parsed by tools like the [[Todo.txt Touch mobile app and Todo.txt Command Line interface|http://todotxt.com]]. This format has been developed and refined over the course of 5 years by the [[Todo.txt community|http://groups.yahoo.com/group/todotxt/]] of users and developers.
 
 The first and most important rule of todo.txt is: _A single line in your todo.txt text file represents a single task._
 
