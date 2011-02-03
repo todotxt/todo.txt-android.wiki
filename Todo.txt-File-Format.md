@@ -1,7 +1,3 @@
-Welcome to the Todo.txt Touch for Android wiki! Here you will find information for both users and developers.
-
-# Todo.txt File Format
-
 Todo.txt is a plain text file, but to note things like priority, projects, context, and date completed, there are a few very simple but flexible file format rules.
 
 The first rule of todo.txt is: _Each tasks is contained in a single line in your text file._
