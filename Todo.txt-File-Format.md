@@ -1,6 +1,8 @@
 Todo.txt is a plain text file, but to parse task metadata like priority, projects, context, creation and completion date, there are a few very simple but flexible file format rules.
 
-The first rule of todo.txt is: _A single line in your todo.txt text file represents a single task._
+These rules make the todo.txt file both readable by humans, and easily parsed by tools like the Todo.txt Touch mobile app and Todo.txt Command Line interface. This format has been developed and refined over the course of 5 years by the (Todo.txt community)[[http://groups.yahoo.com/group/todotxt/]] of users and developers.
+
+The first and most important rule of todo.txt is: _A single line in your todo.txt text file represents a single task._
 
 Here are the rest.
 
@@ -17,17 +19,18 @@ For example, this is a task with an A priority:
 
 These tasks have no priority:
 
-<code>Really gotta call Mom (A) @phone @someday
+<code>Really gotta call Mom (A) @phone @someday</code>
 
-(b)->get back to the boss</code>
+<code>(b)->get back to the boss</code>
 
 ### Rule 2: The date you created the task may optionally appear directly after priority and a space.
 If there is no priority, it appears first. If it exists, the date should always be in the format YYYY-MM-DD.
 
-This task has a creation date:
+These tasks have creation dates:
 
-<code>2011-03-02 Document +TodoTxt task format
-(A) 2011-03-02 Call Mom</code>
+<code>2011-03-02 Document +TodoTxt task format</code>
+
+<code>(A) 2011-03-02 Call Mom</code>
 
 This task doesn't have a creation date:
 
@@ -40,7 +43,6 @@ There may be more than one context or project.
 For example, this task is part of the +Family and +Peace projects as well as the @iphone and @phone contexts:
 
 <code>(A) Call Mom +Family +Peace @iphone @phone</code>
-
 
 ## Complete Tasks: 2 Format Rules
 
