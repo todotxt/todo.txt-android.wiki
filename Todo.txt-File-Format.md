@@ -65,5 +65,5 @@ For example:
 
 <code>x 2011-03-02 2011-03-01 Review Tim's pull request +TodoTxtTouch @github</code>
 
-With the completed date (required), if you've used the prepended date (optional), you can calculate things like how many days it took to complete a task. Personally, I like to run reports on what items are "stalest" on my list, because they're usually indicative of some sort of mental block.
+With the completed date (required), if you've used the prepended date (optional), you can calculate how many days it took to complete a task. 
  
