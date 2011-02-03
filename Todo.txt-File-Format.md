@@ -1,6 +1,6 @@
 Todo.txt is a plain text file, but to parse task metadata like priority, projects, context, creation and completion date, there are a few very simple but flexible file format rules.
 
-The first rule of todo.txt is: _Each tasks is contained in a single line in your text file._
+The first rule of todo.txt is: _A single line in your todo.txt text file represents a single task._
 
 Here are the rest.
 
