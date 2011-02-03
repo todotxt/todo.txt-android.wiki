@@ -23,7 +23,7 @@ These tasks have no priority:
 
 <code>(b)->get back to the boss</code>
 
-### Rule 2: The date you created the task may optionally appear directly after priority and a space.
+### Rule 2: A task's creation date may optionally appear directly after priority and a space.
 If there is no priority, it appears first. If it exists, the date should always be in the format YYYY-MM-DD.
 
 These tasks have creation dates:
