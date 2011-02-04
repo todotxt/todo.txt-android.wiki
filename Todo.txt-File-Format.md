@@ -67,4 +67,7 @@ For example:
 <code>x 2011-03-02 2011-03-01 Review Tim's pull request +TodoTxtTouch @github</code>
 
 With the completed date (required), if you've used the prepended date (optional), you can calculate how many days it took to complete a task. 
- 
+
+## Add-on File Format Definitions
+
+The Todo.txt CLI is extensible with add-ons. An add-on may define its own additional formatting rules for extra metadata. In general, add-on developers should use the format <code>key:value</code> to define additional metadata, for example, <code>due:2010-01-02</code> as a due date.
