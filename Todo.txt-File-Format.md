@@ -24,7 +24,7 @@ These tasks have no priority:
 <code>(b)->get back to the boss</code>
 
 ### Rule 2: A task's creation date may optionally appear directly after priority and a space.
-If there is no priority, it appears first. If it exists, the date should always be in the format YYYY-MM-DD.
+If there is no priority, the creation date appears first. If the creation date exists, it should be in the format YYYY-MM-DD.
 
 These tasks have creation dates:
 
@@ -38,7 +38,8 @@ This task doesn't have a creation date:
  
 ### Rule 3: Contexts and Projects may appear anywhere in the line _after_ priority/prepended date.
 
-There may be more than one context or project. A context or a project can contain any alphanumeric character, as well as special characters like dashes, but it cannot contain a space. A context is preceded by an @ sign. A project is preceded by an plus + sign.
+There may be more than one context or project. A project or context contains any non-whitespace character and must end
+in an alphanumeric or '_'. A context is preceded by an @ sign. A project is preceded by an plus + sign.
 
 For example, this task is part of the +Family and +PeaceLoveAndHappiness projects as well as the @iphone and @phone contexts:
 
@@ -49,7 +50,7 @@ For example, this task is part of the +Family and +PeaceLoveAndHappiness project
 Two things indicate that a task has been completed.
 
 ### Rule 1: A completed task starts with an X.
-If a line starts with an X (case-insensitive) followed directly by a space, it is complete. Period.
+If a task starts with an X (case-insensitive) followed directly by a space, it is complete. Period.
 
 This is a complete task:
 
