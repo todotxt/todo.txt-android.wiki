@@ -5,7 +5,7 @@ Interested in learning Android development? The Todo.txt Touch application is si
 
 Here's how.
 
-First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, [[fork and clone the todo.txt-touch repository|http://help.github.com/forking/]]. Finally, create a new Android project in Eclipse (File->New Project->Android Project). Tick "Create project from existing source" and location to the folder where you saved the source code.
+First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, [[fork and clone the todo.txt-touch repository|http://help.github.com/forking/]]. Finally, create a new Android project in Eclipse (File->New Project->Android Project). Tick "Create project from existing source" and set the location to the folder where you saved the source code.
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
 
