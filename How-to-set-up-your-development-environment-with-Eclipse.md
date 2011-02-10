@@ -1,3 +1,10 @@
+Interested in learning Android development? The Todo.txt Touch application is simple, fun, and all the source code is available right here on GitHub, with a community of developers and users available to answer questions [[via email |http://tech.groups.yahoo.com/group/todotxt/]] and [[on IRC| http://twitter.com/mcguiresm/status/35779814937853952]]. Once you've worked your way through the [[Hello World | http://developer.android.com/guide/tutorials/hello-world.html]] Android tutorial, try grabbing the Todo.txt Touch code and running it in the Android emulator. 
+
+[[http://farm6.static.flickr.com/5257/5430802245_4412a88653.jpg]]
+
+
+Here's how.
+
 First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, fork the todo.txt-touch repository on GitHub and clone it to your local machine. Finally, create a new Android project in Eclipse, and set the source location to the folder where you saved the source code.
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
