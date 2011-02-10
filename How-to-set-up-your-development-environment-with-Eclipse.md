@@ -1,4 +1,4 @@
-First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, fork the todo.txt-touch repository on GitHub and clone it to your local machine. Finally, create a new Android project, and set the source location to the folder where you cloned the code.
+First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, fork the todo.txt-touch repository on GitHub and clone it to your local machine. Finally, create a new Android project in Eclipse, and set the source location to the folder where you saved the source code.
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
 
