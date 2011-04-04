@@ -12,6 +12,8 @@ Name every Object what it is. For example, TodoTxtTouchApplication, or HelpActiv
 
 No string literals inside the code should be used. Externalize string literals to resource files. Resource names should use the underscore style and be as descriptive as possible.
 
+Drawables should be PNG. Use sp/db scale independent size metrics. Layout filenames should use the underscore style and named in such a way that they group logically. (For example, the context menu for complete tasks and incomplete task layout files could be menu_context_complete.xml and menu_context_incomplete.xml.
+
 ## License header
 
 All code should include license header text and JavaDoc style docblocks.
