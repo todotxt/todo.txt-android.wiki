@@ -1,0 +1,22 @@
+Todo.txt Touch's default code style is Eclipse (Helios)'s default (Ctrl+Shift+F)
+
+Readability promotes maintainability. Since this is an open source project that lots of people maintain, readability trumps brevity in all code.
+
+## Variable names
+
+Instance variable names should use the under_score style. Object and method names should be CamelCase or camelCase.
+
+Name every Object what it is. For example, TodoTxtTouchApplication, or HelpActivity.
+
+## Externalize all resources
+
+No string literals inside the code should be used. Externalize string literals to resource files. Resource names should use the underscore style and be as descriptive as possible.
+
+## License header
+
+All code should include license header text and JavaDoc style docblocks.
+
+## Remove unnecessary import statements
+
+Use Ctrl+Shift+O in Eclipse to remove unnecessary imports.
+
