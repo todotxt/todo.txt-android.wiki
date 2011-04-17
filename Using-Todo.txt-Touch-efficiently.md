@@ -1,6 +1,6 @@
 Todo.txt Touch is a companion application to the [Todo.txt CLI](http://todotxt.com) script for handling a todo list in a plain text file. Todo.txt Touch can also be used without the command line interface, by accessing the text file in a standard text editor (like notepad or wordpad on Windows), or by using it exclusively on the Android device.
 
-By setting up Todo.txt CLI to store it's todo.txt file in a [Dropbox](http://www.dropbox.com) folder, you can access the file through Todo.txt Touch for Android devices. The current version does not allow running Todo.txt Touch without an Dropbox](http://www.dropbox.com)account, though there are a free Dropbox](http://www.dropbox.com) plan with more than enough space.
+By setting up Todo.txt CLI to store it's todo.txt file in a [Dropbox](http://www.dropbox.com) folder, you can access the file through Todo.txt Touch for Android devices. The current version does not allow running Todo.txt Touch without a [Dropbox](http://www.dropbox.com) account, though there is a free [Dropbox](http://www.dropbox.com) plan with more than enough space.
 
 ## Important settings
 
