@@ -1,0 +1,3 @@
+h2. There is [[a complete primer on the whys and hows of todo.txt in the Todo.txt Command Line interface wiki|https://github.com/ginatrapani/todo.txt-cli/wiki/The-Todo.txt-Format]].
+
+^Please change any links you might have to point there.^
