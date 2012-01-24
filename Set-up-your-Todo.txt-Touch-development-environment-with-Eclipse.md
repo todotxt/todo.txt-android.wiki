@@ -11,6 +11,10 @@ Initially, the todo.txt-touch project will not compile. Do the following to corr
 
 1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app to get a development consumer key and secret in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. 
 
-2. Clear @Override errors by setting the Java compiler to version 1.6: Project Properties->Compiler Compliance Level->1.6.
+2. Make a copy of `AndroidManifest.sample.xml` to `AndroidManifest.xml` (Don't delete the sample file) and put your Dropbox consumer key into the manifest as described in `AndroidManifest.sample.xml`.
 
-3. Always use Control+Shift+F to format your files. To prevent Eclipse from re-formatting XML file license header blocks, uncheck the "Join Lines" feature under Preferences->XML->XML Files->Editor.
+3. Clear @Override errors by setting the Java compiler to version 1.6: Project Properties->Compiler Compliance Level->1.6.
+
+4. Always use Control+Shift+F to format your files. To prevent Eclipse from re-formatting XML file license header blocks, uncheck the "Join Lines" feature under Preferences->XML->XML Files->Editor.
+
+If you changed the `AndroidManifest.xml` make sure you use Control+Shift+F to format your file, revert the consumer key back to the sample, and then save your `AndroidManifest.xml` to `AndroidManifest.sample.xml` before uploading to github and opening a pull request. The manifest is untracked by git as it has to contain your private Dropbox key at the moment.
