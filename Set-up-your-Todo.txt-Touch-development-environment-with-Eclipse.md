@@ -5,13 +5,13 @@ Interested in learning Android development? The Todo.txt Touch application is si
 
 Here's how.
 
-First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, [[fork and clone the todo.txt-touch repository|http://help.github.com/forking/]]. Finally, create a new Android project in Eclipse (File->New Project->Android Project). Tick "Create project from existing source" and set the location to the folder where you saved the source code.
+First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/installing.html]]. Then, [[fork and clone the todo.txt-touch repository|http://help.github.com/forking/]]. Make a copy of `AndroidManifest.sample.xml` to `AndroidManifest.xml` (Don't delete the sample file). Finally, create a new Android project in Eclipse (File->New Project->Android Project). Tick "Create project from existing source" and set the location to the folder where you saved the source code.
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
 
 1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app to get a development consumer key and secret in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. 
 
-2. Make a copy of `AndroidManifest.sample.xml` to `AndroidManifest.xml` (Don't delete the sample file) and put your Dropbox consumer key into the manifest as described in `AndroidManifest.sample.xml`.
+2. Put your Dropbox consumer key into the manifest as described in `AndroidManifest.sample.xml`
 
 3. Clear @Override errors by setting the Java compiler to version 1.6: Project Properties->Compiler Compliance Level->1.6.
 
