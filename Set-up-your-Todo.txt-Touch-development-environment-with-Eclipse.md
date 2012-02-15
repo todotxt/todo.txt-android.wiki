@@ -9,7 +9,7 @@ First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
 
-1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app to get a development consumer key and secret in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. 
+1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Make sure the Access Level is set to "Full Dropbox." Dropbox will provide a development consumer key and secret for your new app. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. 
 
 2. Put your Dropbox consumer key into the manifest as described in `AndroidManifest.sample.xml`
 
