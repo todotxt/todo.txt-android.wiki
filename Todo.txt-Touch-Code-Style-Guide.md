@@ -19,6 +19,7 @@ Layout filenames should use the underscore style and named in such a way that th
 ## License header
 
 All code should include license header text and JavaDoc style docblocks.
+Contributors are not tracked in the licence header anymore, but through git instead. ([See here](https://github.com/ginatrapani/todo.txt-touch/commit/bd3adc8c670f211f86b13735b8c0b2c61fbfb117))
 
 ## Remove unnecessary import statements
 
