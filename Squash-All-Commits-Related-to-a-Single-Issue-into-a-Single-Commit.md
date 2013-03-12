@@ -1,4 +1,4 @@
-The workflow of the Todo.txt Touch project says that the master branch of ginatrapani/todo.txt-touch is the golden branch from which all development is based off of.
+The workflow of the Todo.txt Touch project says that the master branch of [ginatrapani/todo.txt-touch](https://github.com/ginatrapani/todo.txt-touch) is the golden branch from which all development is based off of.
 
 In order to keep this easy to navigate, it is asked that you squash your commits down to a few, or one, discreet changesets before submitting a pull request. Fixing a bug will usually only need one commit, while a larger feature might contain a couple of separate improvements that is easier to track through different commits.
 
