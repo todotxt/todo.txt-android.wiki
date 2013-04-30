@@ -13,7 +13,7 @@ Create a new Android project in Eclipse (File->New Project->Android->Android Pro
 
 Initially, the todo.txt-touch project will not compile. Do the following to correct any errors and get ready to develop:
 
-1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Make sure the Access Level is set to "Core". Dropbox will provide a development consumer key and secret for your new app. "Core" access is required to allow to access the todo.txt file that can be located anywhere in your Dropbox folder.
+1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Make sure the Access Level is set to "Core > Full access". Dropbox will provide a development consumer key and secret for your new app. "Full access" is required to allow to access the todo.txt file that can be located anywhere in your Dropbox folder.
 
 2. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. Make sure your new consumer key and secret are listed in `dropbox.xml`
 
