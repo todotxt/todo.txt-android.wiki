@@ -17,6 +17,6 @@ Initially, the todo.txt-touch project will not compile. Do the following to corr
 
 2. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. Make sure your new consumer key and secret are listed in `dropbox.xml`
 
-3. Edit the `AndroidManifest.xml` file and add your DropBox API key under the line `<!-- Change this to be db- followed by your Dropbox app key -->`
+3. Rename `AndroidManifest.sample.xml` to `AndroidManifest.xml` file and add your DropBox API key under the line `<!-- Change this to be db- followed by your Dropbox app key -->`
 
 3. Always use Control+Shift+F to format your files. To prevent Eclipse from re-formatting XML file license header blocks, uncheck the "Join Lines" feature under Preferences->XML->XML Files->Editor.
