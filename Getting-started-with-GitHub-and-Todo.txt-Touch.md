@@ -2,7 +2,7 @@ Assuming you have git installed and configured, you will be wanting to get your 
 
 Look to the GitHub Guide for help on this: [Fork A Repo](http://help.github.com/fork-a-repo)
 
-We suggest followin the two first steps here; _First: Fork A Repo_ and _Next: Set Up Your Local Repo_
+We suggest following the two first steps here; _First: Fork A Repo_ and _Next: Set Up Your Local Repo_
 
 In order to keep your repository in sync with the master repository (Gina's), we suggest working on each feature and bugfix in its own branch. In this way it is easier to update your code with changes that may come from other developers, [[using git rebase]].
 
