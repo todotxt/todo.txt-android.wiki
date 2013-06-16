@@ -1,4 +1,4 @@
-Todo.txt Touch's default code style is Eclipse (Helios)'s default (Ctrl+Shift+F)
+Todo.txt's default code style is Eclipse (Helios)'s default (Ctrl+Shift+F)
 
 Readability promotes maintainability. Since this is an open source project that lots of people maintain, readability trumps brevity in all code.
 
