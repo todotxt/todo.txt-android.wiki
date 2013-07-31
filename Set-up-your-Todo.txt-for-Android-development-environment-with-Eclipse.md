@@ -11,8 +11,8 @@ Create a new Android project in Eclipse (File->New Project->Android->Android Pro
 
 Initially, the todo.txt-android project will not compile. Do the following to correct any errors and get ready to develop:
 
-1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]]. Make sure the Access Level is set to "Core > Full access". Dropbox will provide a development consumer key and secret for your new app. "Full access" is required to allow to access the todo.txt file that can be located anywhere in your Dropbox folder.
+1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]].  Click the "Create App" button, select "Dropbox API App" -> "Files and datastores" -> "No - My app needs access to files already on Dropbox" -> "Specific file types - My app only needs access to certain file types, like text or photos" -> "Text files TXT, Markdown, Code files, HTML, etc.".  Click the "Create App" button and your own personal "App key" and "App secret" will be provided by Dropbox for your new app. 
 
-2. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. Make sure your new consumer key and secret are listed in `dropbox.xml`
+2. Create the `\res\values\dropbox.xml` file as per the instructions in `\res\values\sample-dropbox.xml`. Make sure your new consumer key and secret are listed in `dropbox.xml`.  You will need to append a 'db-' prefix in front of the "App key" provided by Dropbox in your dropbox_consumer_key string.
 
 Note: Always use Control+Shift+F to format your files. To prevent Eclipse from re-formatting XML file license header blocks, uncheck the "Join Lines" feature under Preferences->XML->XML Files->Editor.
