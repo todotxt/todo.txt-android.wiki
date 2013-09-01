@@ -9,6 +9,8 @@ First, [[install Eclipse and the Android SDK | http://developer.android.com/sdk/
 
 Create a new Android project in Eclipse (File->New Project->Android->Android Project from Existing Code). Tick "Create project from existing source" and set the location to the folder where you saved the source code.
 
+It is important that you **follow these steps exactly** and perform the clone as a separate step outside of Eclipse and then create the project as described above.  To clone the project directly from within Eclipse may cause problems that cannot be easily resolved.
+
 Initially, the todo.txt-android project will not compile. Do the following to correct any errors and get ready to develop:
 
 1. Log into [[Dropbox | http://dropbox.com]] and create a new Dropbox app in the [[Developers Section | https://www.dropbox.com/developers/apps]].  Click the "Create App" button, select "Dropbox API App" -> "Files and datastores" -> "No - My app needs access to files already on Dropbox" -> "Specific file types - My app only needs access to certain file types, like text or photos" -> "Text files TXT, Markdown, Code files, HTML, etc.".  Click the "Create App" button and your own personal "App key" and "App secret" will be provided by Dropbox for your new app. 
