@@ -33,9 +33,10 @@ You should now see your own personal **App key** and **App secret** displayed on
 ## Add Api key to the project ##
 
 1. Copy `\res\values\sample-dropbox.xml` file to `\res\values\dropbox.xml`. 
-2. Edit `\res\values\sample-dropbox.xml`.
+2. Edit `\res\values\dropbox.xml`.
  * Replace `Enter your Dropbox app key here` with **db-** followed by your Dropbox App key. 
  * Replace `Enter your Dropbox app secret here` with your Dropbox App secret.
+ * Uncomment out those lines.
 
 _It is very important that your App key is prepended with **db-** in the `dropbox.xml` file. Otherwise, the app will crash when you attempt to Log in._
 
