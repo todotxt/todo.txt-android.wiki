@@ -4,9 +4,9 @@ In order to keep this easy to navigate, it is asked that you squash your commits
 
 Once you have rebased your work on top of the latest state of the upstream master, you may have several commits related to the issue you were working on. Once everything is done, squash them into a single commit with a descriptive message, like "Issue #100: Retweet bugfix."
 
-To squash four commits into one, do the following:
+To squash four commits into one, do the following (assuming your upstream master is origin/master):
 
-    $ git rebase -i HEAD~4
+    $ git rebase -i origin/master
 
 In the text editor that comes up, replace the words "pick" with "squash" next to the commits you want to squash into the commit before it. Save and close the editor, and git will combine the "squash"'ed commits with the one before it. Git will then give you the opportunity to change your commit message to something like, "Issue #100: Fixed retweet bug."
 
